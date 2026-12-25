@@ -52,6 +52,6 @@ required; MNIST and LeNet5 are small.
 
 ## Files
 
-- `robust.py` — the attacks, the adversarial accuracy metric, and `train_adversarial` (the defense)
-- `mnist.py` — MNIST loaders and a plain baseline training loop
-- `demo.py` — trains baseline vs robust and draws the comparison
+- `robust.py`, the attacks, the adversarial accuracy metric, and `train_adversarial` (the defense)
+- `mnist.py`, MNIST loaders and a plain baseline training loop
+- `demo.py`, trains baseline vs robust and draws the comparison
